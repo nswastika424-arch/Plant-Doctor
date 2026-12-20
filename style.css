@@ -1,0 +1,449 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-color: #f5f8f2;
+    color: #283b2c;
+    line-height: 1.5;
+}
+
+.dashboard {
+    min-height: 80px;
+    width: 100%;
+    background-color: #344e41;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 35px;
+}
+
+.dashboard h3 {
+    font-weight: 400;
+    font-size: 25px;
+}
+
+.dashboard p {
+    margin-left: -30px;
+    font-weight: 300;
+    font-size: 12px;
+    color: #dce8dc;
+}
+
+.dashboard button {
+    background: transparent;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.dashboard button:hover {
+    background-color: #52745e;
+}
+
+
+/*home */
+
+.home {
+    background-color: #e8f0e5;
+    padding: 80px 54px;
+    text-align: center;
+}
+
+.home h1 {
+    font-size: 42px;
+    color: #294b35;
+    margin-bottom: 20px;
+}
+
+.home p {
+    margin: auto;
+    font-size: 17px;
+    color: #536657;
+    max-width: 750px;
+}
+
+#tryBtn {
+    background-color: #527d5b;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 14px 25px;
+    margin-top: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#tryBtn:hover {
+    background-color: #365b40;
+}
+
+
+/* Home Features */
+
+.stepsInfo {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+
+.stepsInfo div {
+    background-color: white;
+    width: 230px;
+    padding: 25px 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.stepsInfo div:hover {
+    transform: translateY(-5px);
+}
+
+.stepsInfo h2 {
+    font-size: 19px;
+    color: #365b40;
+    margin-bottom: 10px;
+}
+
+.stepsInfo p {
+    font-size: 14px;
+    color: #68766a;
+}
+
+/* How It Works */
+
+.howItWorks {
+    text-align: center;
+    padding: 75px 40px;
+}
+
+.howItWorks h1 {
+    font-size: 35px;
+    color: #294b35;
+    margin-bottom: 10px;
+}
+
+.howItWorks > p {
+    color: #68766a;
+    margin-bottom: 40px;
+}
+
+.howItWorks button {
+    background-color: #dce9d8;
+    color: #365b40;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.howItWorks > div {
+    display: inline-block;
+    vertical-align: top;
+    background-color: white;
+    width: 220px;
+    min-height: 170px;
+    padding: 25px;
+    margin: 10px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.howItWorks > div:hover {
+    transform: translateY(-5px);
+}
+
+.howItWorks h2 {
+    color: #365b40;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.howItWorks div p {
+    color: #68766a;
+    font-size: 14px;
+}
+
+/*plant caretips */
+
+.plantCareTips {
+    background-color: #e8f0e5;
+    padding: 70px 50px;
+    text-align: center;
+}
+
+.plantCareTips h1 {
+    font-size: 36px;
+    color: #294b35;
+    margin-bottom: 10px;
+}
+
+.plantCareTips > p {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    color: #68766a;
+}
+
+.plantCareTips > div {
+    background-color: white;
+    max-width: 900px;
+    margin: 25px auto 20px;
+    padding: 30px 35px;
+    border-radius: 14px;
+    text-align: left;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.plantCareTips > div h2 {
+    color: #365b40;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.plantCareTips > div p {
+    color: #59675b;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* about Us */
+
+.aboutUs {
+    padding: 74px 80px;
+    text-align: center;
+    background-color: #f5f8f2;
+}
+
+.aboutUs h1 {
+    font-size: 36px;
+    color: #294b35;
+    margin-bottom: 20px;
+}
+
+.aboutUs h2 {
+    color: #527d5b;
+    font-size: 23px;
+    margin-bottom: 10px;
+    margin-top: 30px;
+}
+
+.aboutUs p {
+    max-width: 800px;
+    margin: 0 auto 30px;
+    color: #59675b;
+    font-size: 16px;
+    line-height: 2;
+}
+
+/* image Upload */
+
+.uploadSection {
+    background-color: #e8f0e5;
+    padding: 75px 30px;
+    text-align: center;
+}
+
+.uploadSection h1 {
+    font-size: 36px;
+    color: #294b35;
+    margin-bottom: 12px;
+}
+
+.uploadSection > p {
+    color: #68766a;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+#plantImage {
+    display: block;
+    margin: 0 auto 20px;
+    padding: 15px;
+    width: 320px;
+    max-width: 100%;
+    background-color: white;
+    border: 1px dashed #527d5b;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#analyzeBtn {
+    background-color: #527d5b;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 13px 28px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#analyzeBtn:hover {
+    background-color: #365b40;
+}
+
+/*diagnosis */
+
+.resultSection {
+    background-color:white;
+    max-width: 750px;
+    margin: 40px auto 0;
+    padding: 30px;
+    border-radius: 14px;
+    text-align: left;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.resultSection h2 {
+    text-align: center;
+    color: #365b40;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.resultSection p {
+    background-color: #f5f8f2;
+    color: #536657;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    border-radius: 7px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* footer */
+
+.footer {
+    background-color: #344e41;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer h2 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    color: #dce8dc;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* responsiveness */
+
+@media (max-width: 768px) {
+
+    .dashboard {
+        height: auto;
+        padding: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .dashboard h3,
+    .dashboard p {
+        width: 100%;
+        text-align: center;
+        margin: 0;
+    }
+
+    .dashboard button {
+        font-size: 13px;
+        padding: 8px;
+    }
+    .home {
+        padding: 50px 20px;
+    }
+
+    .stepsInfo {
+        margin-top: 35px;
+    }
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .home p {
+        font-size: 15px;
+    }
+
+    .howItWorks {
+        padding: 50px 15px;
+    }
+
+    .howItWorks h1 {
+        font-size: 29px;
+    }
+    .plantCareTips {
+        padding: 50px 20px;
+    }
+
+    .plantCareTips > div {
+        padding: 25px 20px;
+    }
+
+    .aboutUs {
+        padding: 50px 20px;
+    }
+
+    .aboutUs h1 {
+        font-size: 30px;
+    }
+    .uploadSection {
+        padding:50px 20px;
+    }
+
+    .uploadSection h1 {
+        font-size: 30px;
+    }
+    .resultSection {
+        padding: 20px;
+    }
+}
+/* too snall*/
+@media (max-width: 480px) {
+
+    .home h1 {
+        font-size: 27px;
+    }
+
+    .stepsInfo div {
+        width: 100%;
+    }
+
+    .howItWorks > div {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .plantCareTips h1 {
+        font-size: 29px;
+    }
+
+    .plantCareTips > div h2 {
+        font-size: 20px;
+    }
+
+    .aboutUs h1 {
+        font-size: 28px;
+    }
+    #plantImage {
+        width: 100%;
+    }
+}
