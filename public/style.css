@@ -21,7 +21,6 @@ body {
     justify-content: space-between;
     padding: 10px 35px;
 }
-
 .dashboard h3 {
     font-weight: 400;
     font-size: 25px;
@@ -51,7 +50,6 @@ body {
 
 
 /*home */
-
 .home {
     background-color: #e8f0e5;
     padding: 80px 54px;
@@ -70,7 +68,6 @@ body {
     color: #536657;
     max-width: 750px;
 }
-
 #tryBtn {
     background-color: #527d5b;
     color: white;
@@ -82,7 +79,6 @@ body {
     cursor: pointer;
     transition: 0.3s;
 }
-
 #tryBtn:hover {
     background-color: #365b40;
 }
@@ -110,7 +106,6 @@ body {
 .stepsInfo div:hover {
     transform: translateY(-5px);
 }
-
 .stepsInfo h2 {
     font-size: 19px;
     color: #365b40;
@@ -139,7 +134,6 @@ body {
     color: #68766a;
     margin-bottom: 40px;
 }
-
 .howItWorks button {
     background-color: #dce9d8;
     color: #365b40;
@@ -165,7 +159,6 @@ body {
 .howItWorks > div:hover {
     transform: translateY(-5px);
 }
-
 .howItWorks h2 {
     color: #365b40;
     font-size: 20px;
@@ -196,7 +189,6 @@ body {
     margin: 0 auto 40px;
     color: #68766a;
 }
-
 .plantCareTips > div {
     background-color: white;
     max-width: 900px;
@@ -220,7 +212,6 @@ body {
 }
 
 /* about Us */
-
 .aboutUs {
     padding: 74px 80px;
     text-align: center;
@@ -249,7 +240,6 @@ body {
 }
 
 /* image Upload */
-
 .uploadSection {
     background-color: #e8f0e5;
     padding: 75px 30px;
@@ -267,7 +257,6 @@ body {
     font-size: 16px;
     margin-bottom: 30px;
 }
-
 #plantImage {
     display: block;
     margin: 0 auto 20px;
@@ -290,7 +279,6 @@ body {
     cursor: pointer;
     transition: 0.3s;
 }
-
 #analyzeBtn:hover {
     background-color: #365b40;
 }
@@ -313,7 +301,6 @@ body {
     font-size: 25px;
     margin-bottom: 25px;
 }
-
 .resultSection p {
     background-color: #f5f8f2;
     color: #536657;
@@ -346,7 +333,6 @@ body {
 }
 
 /* responsiveness */
-
 @media (max-width: 768px) {
 
     .dashboard {
@@ -378,7 +364,6 @@ body {
     .home h1 {
         font-size: 32px;
     }
-
     .home p {
         font-size: 15px;
     }
@@ -408,7 +393,6 @@ body {
     .uploadSection {
         padding:50px 20px;
     }
-
     .uploadSection h1 {
         font-size: 30px;
     }
@@ -439,7 +423,6 @@ body {
     .plantCareTips > div h2 {
         font-size: 20px;
     }
-
     .aboutUs h1 {
         font-size: 28px;
     }
